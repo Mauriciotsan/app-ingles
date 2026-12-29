@@ -1,0 +1,184 @@
+{
+  "id": "texto1",
+  "title": "A Late Delivery",
+  "subtitle": "Uma entrega atrasada · logística · nível estimado A2–B1",
+  "speakers": ["Ana", "Mike"],
+  "sentences": [
+    {
+      "id": "s1",
+      "speaker": "Ana",
+      "emotion": "neutral",
+      "en": "Hey Mike, I need a quick update. Where are you right now?",
+      "pt": "Ei, Mike, preciso de uma atualização rápida. Onde você está agora?",
+      "marks": []
+    },
+    {
+      "id": "s2",
+      "speaker": "Mike",
+      "emotion": "sad",
+      "en": "Ana, my bad, I should have called earlier. The truck is stuck at the border, so the delivery will be late.",
+      "pt": "Ana, foi mal, eu devia ter ligado antes. O caminhão está preso na fronteira, então a entrega vai atrasar.",
+      "marks": [
+        { "text": "my bad", "type": "slang", "pt": "foi mal", "level": "gíria, informal", "note": "Mais comum nos EUA. Evite em e-mail formal." },
+        { "text": "so", "type": "connector", "pt": "então", "level": "conector", "note": "Indica consequência: algo aconteceu, por isso outra coisa acontece." }
+      ]
+    },
+    {
+      "id": "s3",
+      "speaker": "Ana",
+      "emotion": "angry",
+      "en": "What? That is the third time this month! The client is waiting, and I did not get a heads-up.",
+      "pt": "O quê? É a terceira vez neste mês! O cliente está esperando, e eu não recebi nenhum aviso.",
+      "marks": [
+        { "text": "and", "type": "connector", "pt": "e", "level": "conector", "note": "Soma ideias." },
+        { "text": "heads-up", "type": "slang", "pt": "aviso prévio", "level": "informal, comum no trabalho", "note": "Give me a heads-up = me avise antes." }
+      ]
+    },
+    {
+      "id": "s4",
+      "speaker": "Mike",
+      "emotion": "sad",
+      "en": "I know, and I am sorry. Although I left on time, the inspection took two hours.",
+      "pt": "Eu sei, e sinto muito. Embora eu tenha saído no horário, a inspeção levou duas horas.",
+      "marks": [
+        { "text": "although", "type": "connector", "pt": "embora", "level": "conector", "note": "Contraste: reconhece um fato, mas o resultado foi outro." }
+      ]
+    },
+    {
+      "id": "s5",
+      "speaker": "Ana",
+      "emotion": "calm",
+      "en": "Okay, take a breath. It is late, but no worries, we can fix this. Unless the road is closed, you can still get there before six.",
+      "pt": "Tudo bem, respire. Está tarde, mas tranquilo, a gente resolve isso. A menos que a estrada esteja fechada, você ainda pode chegar antes das seis.",
+      "marks": [
+        { "text": "but", "type": "connector", "pt": "mas", "level": "conector", "note": "Contraste simples entre duas ideias." },
+        { "text": "no worries", "type": "slang", "pt": "tranquilo, sem problema", "level": "informal", "note": "Resposta comum a um pedido de desculpas." },
+        { "text": "unless", "type": "connector", "pt": "a menos que", "level": "conector", "note": "Condição negativa: só vale se a condição NÃO acontecer." }
+      ]
+    },
+    {
+      "id": "s6",
+      "speaker": "Mike",
+      "emotion": "neutral",
+      "en": "Hang tight. I will be back on the road in ten minutes.",
+      "pt": "Aguenta aí. Voltarei à estrada em dez minutos.",
+      "marks": [
+        { "text": "hang tight", "type": "slang", "pt": "aguenta aí, espere um pouco", "level": "informal", "note": "Pede paciência por pouco tempo." }
+      ]
+    },
+    {
+      "id": "s7",
+      "speaker": "Mike",
+      "emotion": "cheerful",
+      "en": "Good news, Ana! I made it, and nothing was damaged.",
+      "pt": "Boas notícias, Ana! Consegui chegar, e nada foi danificado.",
+      "marks": [
+        { "text": "I made it", "type": "slang", "pt": "consegui chegar, consegui", "level": "informal", "note": "Make it = conseguir chegar ou ter sucesso." }
+      ]
+    },
+    {
+      "id": "s8",
+      "speaker": "Ana",
+      "emotion": "cheerful",
+      "en": "Great job! Finally! Let's wrap this up and talk tomorrow.",
+      "pt": "Ótimo trabalho! Finalmente! Vamos encerrar isso e conversar amanhã.",
+      "marks": [
+        { "text": "finally", "type": "connector", "pt": "finalmente", "level": "conector", "note": "Fim de uma espera ou de uma lista." },
+        { "text": "wrap this up", "type": "idiom", "pt": "encerrar isso", "level": "expressão idiomática", "note": "Wrap up = concluir. Não é gíria: é comum no trabalho." }
+      ]
+    }
+  ],
+  "glossary": {
+    "hey": "ei",
+    "mike": "nome de pessoa",
+    "ana": "nome de pessoa",
+    "i": "eu",
+    "need": "precisar",
+    "a": "um, uma",
+    "quick": "rápido",
+    "update": "atualização",
+    "where": "onde",
+    "are": "estar, ser (você está)",
+    "you": "você",
+    "right": "certo; right now = agora mesmo",
+    "now": "agora",
+    "my": "meu, minha",
+    "bad": "ruim",
+    "should": "deveria",
+    "have": "ter (should have called = devia ter ligado)",
+    "called": "liguei, ligado (de call)",
+    "earlier": "antes, mais cedo",
+    "the": "o, a, os, as",
+    "truck": "caminhão",
+    "is": "é, está",
+    "stuck": "preso",
+    "at": "em, no",
+    "border": "fronteira",
+    "delivery": "entrega",
+    "will": "indica futuro",
+    "be": "ser, estar",
+    "late": "atrasado; tarde",
+    "what": "o quê, qual",
+    "that": "isso, aquele; que",
+    "third": "terceiro",
+    "time": "vez; tempo",
+    "this": "este, esta, isto",
+    "month": "mês",
+    "client": "cliente",
+    "waiting": "esperando",
+    "did": "auxiliar do passado (did not = não)",
+    "not": "não",
+    "get": "receber, conseguir",
+    "know": "saber, conhecer",
+    "am": "sou, estou",
+    "sorry": "sinto muito, desculpe",
+    "left": "saí (passado de leave)",
+    "on": "em, no",
+    "inspection": "inspeção",
+    "took": "levou (passado de take)",
+    "two": "dois",
+    "hours": "horas",
+    "okay": "tudo bem",
+    "take": "tomar, pegar (take a breath = respire)",
+    "breath": "fôlego, respiração",
+    "it": "isso, ele, ela",
+    "no": "não, nenhum",
+    "worries": "preocupações",
+    "we": "nós, a gente",
+    "can": "poder, conseguir",
+    "fix": "consertar, resolver",
+    "road": "estrada",
+    "closed": "fechada, fechado",
+    "still": "ainda",
+    "there": "lá",
+    "before": "antes de",
+    "six": "seis",
+    "hang": "pendurar (hang tight = aguentar firme)",
+    "tight": "apertado, firme",
+    "back": "de volta",
+    "in": "em, dentro de",
+    "ten": "dez",
+    "minutes": "minutos",
+    "good": "bom, boa",
+    "news": "notícias",
+    "made": "fez (passado de make)",
+    "nothing": "nada",
+    "was": "era, estava",
+    "damaged": "danificado",
+    "great": "ótimo",
+    "job": "trabalho",
+    "let's": "vamos (let us)",
+    "let": "deixar (let's = vamos)",
+    "wrap": "embrulhar (wrap up = encerrar)",
+    "up": "para cima",
+    "and": "e",
+    "talk": "conversar, falar",
+    "tomorrow": "amanhã",
+    "heads": "cabeças",
+    "although": "embora",
+    "unless": "a menos que",
+    "but": "mas",
+    "so": "então",
+    "finally": "finalmente"
+  }
+}
