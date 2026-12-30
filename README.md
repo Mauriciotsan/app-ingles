@@ -70,3 +70,18 @@ Se o arquivo existir, o app toca o MP3. Se não existir, usa a voz provisória. 
 | 2 | Flashcards, quiz e frases do dia a dia |
 | 3 | Mapas mentais com conectores e gírias, trilha por nível |
 | 4 | Professor, conversa e correção com IA |
+
+## Gerar os áudios finais (Azure Speech, plano gratuito)
+
+O script `tools/gerar_audio.py` cria um MP3 por frase e por sotaque (`audio/us/s1.mp3`, `audio/gb/s1.mp3`...).
+
+```bash
+pip install requests
+python tools/gerar_audio.py --dry-run        # simula: mostra o SSML e conta caracteres
+export AZURE_SPEECH_KEY="sua-chave"          # fica só no seu computador, nunca no repositório
+export AZURE_SPEECH_REGION="brazilsouth"
+python tools/gerar_audio.py --list-voices    # confere vozes e estilos disponíveis
+python tools/gerar_audio.py                  # gera os MP3
+```
+
+O texto 1 tem 1.250 caracteres por sotaque (0,25% do limite gratuito de 500 mil/mês).
