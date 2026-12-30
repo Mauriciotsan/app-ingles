@@ -1,0 +1,25 @@
+name: Gerar áudios (Azure Speech)
+on:
+  workflow_dispatch:   # só roda quando você clicar em "Run workflow"
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Conferir vozes e estilos
+        run: python tools/gerar_audio.py --list-voices
+      - name: Gerar MP3
+        run: python tools/gerar_audio.py
+      - name: Salvar áudios no repositório
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add audio
+          git diff --cached --quiet || git commit -m "Adiciona áudios gerados"
+          git push
